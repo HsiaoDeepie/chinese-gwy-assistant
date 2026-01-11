@@ -1,0 +1,71 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE and editor files
+.vscode/**
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.idea/
+*.swp
+*.swo
+*~
+.claude
+.marscode
+
+# OS-specific files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+
+# PySide6/Qt specific files
+# Compiled UI files from .ui files
+*.ui~
+*.ui.bak
+# Compiled resource files from .qrc files
+*.qrc~
+*.qrc.bak
+# QML cache
+.qmlc/
+# Qt Creator files
+*.autosave
+*.user
+*.user.*
+# Python compiled UI files (PySide/PyQt)
+*_ui.py
+*_rc.py
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+
+# Application logs
+*.log
+local_settings.py
+
+# Package managers
+.uv/
+uv.lock
+
+config
+.claude

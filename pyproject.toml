@@ -1,0 +1,15 @@
+[project]
+name = "chinese-gwy-assistant"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "pyside6>=6.10.1",
+    "pyside6-fluent-widgets>=1.10.5",
+    "python-docx>=1.2.0",
+]
+
+[tool.uv.workspace]
+members = [
+    "duty",
+]
